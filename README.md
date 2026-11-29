@@ -4,7 +4,7 @@ Management Information Systems student in Suez, Egypt. I am learning SQL and dat
 
 ## What I am working on
 
-- **[sql-practice](https://github.com/abood-ayman/sql-practice)**: my SQL practice log with exercises and notes. I am still learning. My AI assistant (Rafeeq) helps write the practice files and notes, each file says so, and every query was run in SQLite.
+- **[sql-practice](https://github.com/abood-ayman/sql-practice)**: my SQL practice log with exercises and notes. I am still learning. Rafeeq, my AI assistant, helps write the practice files and notes, each file says so, and every query was run in SQLite.
 - **[database-learning-path](https://github.com/abood-ayman/database-learning-path)**: a free beginner path for learning SQL, with a live site: https://abood-ayman.github.io/database-learning-path/
 
 ## Other projects
