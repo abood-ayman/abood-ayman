@@ -9,7 +9,7 @@ Management Information Systems student in Suez, Egypt. I am learning SQL and dat
 
 ## Other projects
 
-- [Mirror Ledger](https://github.com/abood-ayman/mirror-ledger-app) and [ProApply Studio](https://github.com/abood-ayman/proapply-studio-app): two personal apps, still under development. I built them with AI tools (Google AI Studio).
+- [ProApply Studio](https://github.com/abood-ayman/proapply-studio-app): a personal CV and document builder app, paused and not maintained (archived). I built it with AI tools (Google AI Studio).
 - Small free Arabic web tools (calculators and converters) that run in the browser with no accounts or servers. I made them with the help of AI tools. They are all in my [repositories](https://github.com/abood-ayman?tab=repositories), the names end in `-ar` or `-eg`.
 
 ## Background
