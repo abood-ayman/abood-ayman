@@ -1,6 +1,6 @@
 # Abdullah Ayman
 
-Management Information Systems student in Suez, Egypt. I am learning SQL and databases.
+Management Information Systems student. I am learning SQL and databases.
 
 ## What I am working on
 
