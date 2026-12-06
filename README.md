@@ -9,5 +9,4 @@ I practice SQL and databases, and I build small free Arabic web tools that run i
 
 ## Other projects
 
-- [ProApply Studio](https://github.com/abood-ayman/proapply-studio-app): a personal CV and document builder app, paused and not maintained (archived). I built it with AI tools (Google AI Studio).
 - Small free Arabic web tools (calculators and converters) that run in the browser with no accounts or servers. I made them with the help of AI tools. They are all in my [repositories](https://github.com/abood-ayman?tab=repositories), the names end in `-ar` or `-eg`.
